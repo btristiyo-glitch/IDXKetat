@@ -14507,3 +14507,405 @@
 2026-12-17 10:51:46,292 | WARNING | WIFI.JK empty data on attempt 4
 2026-12-17 10:51:47,549 | INFO | WIFI.JK - no data
 2026-12-17 10:51:47,549 | INFO | SCAN DONE | scanned=0 failed=80 setups=0 output=alert.csv
+2026-12-17 16:20:31,467 | INFO | Loaded 80 tickers
+2026-12-17 16:20:33,172 | WARNING | AADI.JK empty data on attempt 1
+2026-12-17 16:20:34,284 | WARNING | AADI.JK empty data on attempt 2
+2026-12-17 16:20:35,963 | WARNING | AADI.JK empty data on attempt 3
+2026-12-17 16:20:37,164 | WARNING | AADI.JK empty data on attempt 4
+2026-12-17 16:20:37,892 | INFO | AADI.JK - no data
+2026-12-17 16:20:38,451 | WARNING | ACES.JK empty data on attempt 1
+2026-12-17 16:20:40,549 | WARNING | ACES.JK empty data on attempt 2
+2026-12-17 16:20:43,682 | WARNING | ACES.JK empty data on attempt 3
+2026-12-17 16:20:44,999 | WARNING | ACES.JK empty data on attempt 4
+2026-12-17 16:20:45,836 | INFO | ACES.JK - no data
+2026-12-17 16:20:46,450 | WARNING | ADMR.JK empty data on attempt 1
+2026-12-17 16:20:48,875 | WARNING | ADMR.JK empty data on attempt 2
+2026-12-17 16:20:50,769 | WARNING | ADMR.JK empty data on attempt 3
+2026-12-17 16:20:52,390 | WARNING | ADMR.JK empty data on attempt 4
+2026-12-17 16:20:53,765 | INFO | ADMR.JK - no data
+2026-12-17 16:20:54,461 | WARNING | ADRO.JK empty data on attempt 1
+2026-12-17 16:20:56,660 | WARNING | ADRO.JK empty data on attempt 2
+2026-12-17 16:20:59,160 | WARNING | ADRO.JK empty data on attempt 3
+2026-12-17 16:21:01,225 | WARNING | ADRO.JK empty data on attempt 4
+2026-12-17 16:21:02,149 | INFO | ADRO.JK - no data
+2026-12-17 16:21:02,886 | WARNING | AKRA.JK empty data on attempt 1
+2026-12-17 16:22:06,539 | WARNING | AKRA.JK empty data on attempt 2
+2026-12-17 16:22:08,491 | WARNING | AKRA.JK empty data on attempt 3
+2026-12-17 16:22:10,048 | WARNING | AKRA.JK empty data on attempt 4
+2026-12-17 16:22:11,545 | INFO | AKRA.JK - no data
+2026-12-17 16:22:13,299 | WARNING | AMMN.JK empty data on attempt 1
+2026-12-17 16:22:15,582 | WARNING | AMMN.JK empty data on attempt 2
+2026-12-17 16:22:18,765 | WARNING | AMMN.JK empty data on attempt 3
+2026-12-17 16:22:20,247 | WARNING | AMMN.JK empty data on attempt 4
+2026-12-17 16:22:21,658 | INFO | AMMN.JK - no data
+2026-12-17 16:22:23,458 | WARNING | AMRT.JK empty data on attempt 1
+2026-12-17 16:22:26,408 | WARNING | AMRT.JK empty data on attempt 2
+2026-12-17 16:22:27,610 | WARNING | AMRT.JK empty data on attempt 3
+2026-12-17 16:22:28,893 | WARNING | AMRT.JK empty data on attempt 4
+2026-12-17 16:22:30,312 | INFO | AMRT.JK - no data
+2026-12-17 16:22:31,013 | WARNING | ANTM.JK empty data on attempt 1
+2026-12-17 16:22:33,146 | WARNING | ANTM.JK empty data on attempt 2
+2026-12-17 16:22:35,696 | WARNING | ANTM.JK empty data on attempt 3
+2026-12-17 16:22:37,461 | WARNING | ANTM.JK empty data on attempt 4
+2026-12-17 16:22:38,354 | INFO | ANTM.JK - no data
+2026-12-17 16:22:40,003 | WARNING | ARTO.JK empty data on attempt 1
+2026-12-17 16:22:41,891 | WARNING | ARTO.JK empty data on attempt 2
+2026-12-17 16:22:43,546 | WARNING | ARTO.JK empty data on attempt 3
+2026-12-17 16:22:45,287 | WARNING | ARTO.JK empty data on attempt 4
+2026-12-17 16:22:46,116 | INFO | ARTO.JK - no data
+2026-12-17 16:22:46,980 | WARNING | ASII.JK empty data on attempt 1
+2026-12-17 16:22:49,833 | WARNING | ASII.JK empty data on attempt 2
+2026-12-17 16:22:52,757 | WARNING | ASII.JK empty data on attempt 3
+2026-12-17 16:22:54,496 | WARNING | ASII.JK empty data on attempt 4
+2026-12-17 16:22:55,085 | INFO | ASII.JK - no data
+2026-12-17 16:22:55,762 | WARNING | BBCA.JK empty data on attempt 1
+2026-12-17 16:22:57,754 | WARNING | BBCA.JK empty data on attempt 2
+2026-12-17 16:22:59,122 | WARNING | BBCA.JK empty data on attempt 3
+2026-12-17 16:23:00,434 | WARNING | BBCA.JK empty data on attempt 4
+2026-12-17 16:23:01,773 | INFO | BBCA.JK - no data
+2026-12-17 16:23:02,330 | WARNING | BBNI.JK empty data on attempt 1
+2026-12-17 16:23:04,711 | WARNING | BBNI.JK empty data on attempt 2
+2026-12-17 16:23:06,117 | WARNING | BBNI.JK empty data on attempt 3
+2026-12-17 16:23:08,763 | WARNING | BBNI.JK empty data on attempt 4
+2026-12-17 16:23:09,454 | INFO | BBNI.JK - no data
+2026-12-17 16:23:11,360 | WARNING | BBRI.JK empty data on attempt 1
+2026-12-17 16:23:12,723 | WARNING | BBRI.JK empty data on attempt 2
+2026-12-17 16:23:14,451 | WARNING | BBRI.JK empty data on attempt 3
+2026-12-17 16:23:16,635 | WARNING | BBRI.JK empty data on attempt 4
+2026-12-17 16:23:17,189 | INFO | BBRI.JK - no data
+2026-12-17 16:23:17,805 | WARNING | BBTN.JK empty data on attempt 1
+2026-12-17 16:23:19,434 | WARNING | BBTN.JK empty data on attempt 2
+2026-12-17 16:23:21,431 | WARNING | BBTN.JK empty data on attempt 3
+2026-12-17 16:23:24,357 | WARNING | BBTN.JK empty data on attempt 4
+2026-12-17 16:23:24,959 | INFO | BBTN.JK - no data
+2026-12-17 16:23:25,543 | WARNING | BKSL.JK empty data on attempt 1
+2026-12-17 16:23:27,028 | WARNING | BKSL.JK empty data on attempt 2
+2026-12-17 16:23:28,240 | WARNING | BKSL.JK empty data on attempt 3
+2026-12-17 16:23:30,123 | WARNING | BKSL.JK empty data on attempt 4
+2026-12-17 16:23:31,117 | INFO | BKSL.JK - no data
+2026-12-17 16:23:31,699 | WARNING | BMRI.JK empty data on attempt 1
+2026-12-17 16:23:33,109 | WARNING | BMRI.JK empty data on attempt 2
+2026-12-17 16:23:34,520 | WARNING | BMRI.JK empty data on attempt 3
+2026-12-17 16:23:36,087 | WARNING | BMRI.JK empty data on attempt 4
+2026-12-17 16:23:37,009 | INFO | BMRI.JK - no data
+2026-12-17 16:23:37,651 | WARNING | BRMS.JK empty data on attempt 1
+2026-12-17 16:23:39,570 | WARNING | BRMS.JK empty data on attempt 2
+2026-12-17 16:23:41,721 | WARNING | BRMS.JK empty data on attempt 3
+2026-12-17 16:23:43,460 | WARNING | BRMS.JK empty data on attempt 4
+2026-12-17 16:23:44,160 | INFO | BRMS.JK - no data
+2026-12-17 16:23:44,787 | WARNING | BRPT.JK empty data on attempt 1
+2026-12-17 16:23:46,365 | WARNING | BRPT.JK empty data on attempt 2
+2026-12-17 16:23:47,768 | WARNING | BRPT.JK empty data on attempt 3
+2026-12-17 16:23:50,892 | WARNING | BRPT.JK empty data on attempt 4
+2026-12-17 16:23:51,941 | INFO | BRPT.JK - no data
+2026-12-17 16:23:52,533 | WARNING | BSDE.JK empty data on attempt 1
+2026-12-17 16:23:53,937 | WARNING | BSDE.JK empty data on attempt 2
+2026-12-17 16:23:55,956 | WARNING | BSDE.JK empty data on attempt 3
+2026-12-17 16:23:57,135 | WARNING | BSDE.JK empty data on attempt 4
+2026-12-17 16:23:57,912 | INFO | BSDE.JK - no data
+2026-12-17 16:24:00,496 | WARNING | BUKA.JK empty data on attempt 1
+2026-12-17 16:24:02,113 | WARNING | BUKA.JK empty data on attempt 2
+2026-12-17 16:24:03,958 | WARNING | BUKA.JK empty data on attempt 3
+2026-12-17 16:24:05,406 | WARNING | BUKA.JK empty data on attempt 4
+2026-12-17 16:24:06,806 | INFO | BUKA.JK - no data
+2026-12-17 16:24:08,459 | WARNING | BUMI.JK empty data on attempt 1
+2026-12-17 16:24:09,975 | WARNING | BUMI.JK empty data on attempt 2
+2026-12-17 16:24:11,802 | WARNING | BUMI.JK empty data on attempt 3
+2026-12-17 16:24:13,320 | WARNING | BUMI.JK empty data on attempt 4
+2026-12-17 16:24:13,935 | INFO | BUMI.JK - no data
+2026-12-17 16:24:15,585 | WARNING | CBDK.JK empty data on attempt 1
+2026-12-17 16:24:17,069 | WARNING | CBDK.JK empty data on attempt 2
+2026-12-17 16:24:18,379 | WARNING | CBDK.JK empty data on attempt 3
+2026-12-17 16:24:19,591 | WARNING | CBDK.JK empty data on attempt 4
+2026-12-17 16:24:20,097 | INFO | CBDK.JK - no data
+2026-12-17 16:24:20,687 | WARNING | CMRY.JK empty data on attempt 1
+2026-12-17 16:24:22,006 | WARNING | CMRY.JK empty data on attempt 2
+2026-12-17 16:24:24,711 | WARNING | CMRY.JK empty data on attempt 3
+2026-12-17 16:24:28,623 | WARNING | CMRY.JK empty data on attempt 4
+2026-12-17 16:24:29,632 | INFO | CMRY.JK - no data
+2026-12-17 16:24:30,193 | WARNING | CPIN.JK empty data on attempt 1
+2026-12-17 16:24:32,803 | WARNING | CPIN.JK empty data on attempt 2
+2026-12-17 16:24:34,829 | WARNING | CPIN.JK empty data on attempt 3
+2026-12-17 16:24:36,487 | WARNING | CPIN.JK empty data on attempt 4
+2026-12-17 16:24:37,775 | INFO | CPIN.JK - no data
+2026-12-17 16:24:38,432 | WARNING | CTRA.JK empty data on attempt 1
+2026-12-17 16:24:40,731 | WARNING | CTRA.JK empty data on attempt 2
+2026-12-17 16:24:42,244 | WARNING | CTRA.JK empty data on attempt 3
+2026-12-17 16:24:43,968 | WARNING | CTRA.JK empty data on attempt 4
+2026-12-17 16:24:44,737 | INFO | CTRA.JK - no data
+2026-12-17 16:24:45,348 | WARNING | CUAN.JK empty data on attempt 1
+2026-12-17 16:24:46,836 | WARNING | CUAN.JK empty data on attempt 2
+2026-12-17 16:24:48,233 | WARNING | CUAN.JK empty data on attempt 3
+2026-12-17 16:24:49,860 | WARNING | CUAN.JK empty data on attempt 4
+2026-12-17 16:24:50,665 | INFO | CUAN.JK - no data
+2026-12-17 16:24:52,420 | WARNING | DEWA.JK empty data on attempt 1
+2026-12-17 16:24:54,227 | WARNING | DEWA.JK empty data on attempt 2
+2026-12-17 16:24:55,963 | WARNING | DEWA.JK empty data on attempt 3
+2026-12-17 16:24:57,140 | WARNING | DEWA.JK empty data on attempt 4
+2026-12-17 16:24:58,038 | INFO | DEWA.JK - no data
+2026-12-17 16:24:58,688 | WARNING | DSNG.JK empty data on attempt 1
+2026-12-17 16:25:03,269 | WARNING | DSNG.JK empty data on attempt 2
+2026-12-17 16:25:04,863 | WARNING | DSNG.JK empty data on attempt 3
+2026-12-17 16:25:06,531 | WARNING | DSNG.JK empty data on attempt 4
+2026-12-17 16:25:07,707 | INFO | DSNG.JK - no data
+2026-12-17 16:25:08,308 | WARNING | ELSA.JK empty data on attempt 1
+2026-12-17 16:25:10,768 | WARNING | ELSA.JK empty data on attempt 2
+2026-12-17 16:25:12,830 | WARNING | ELSA.JK empty data on attempt 3
+2026-12-17 16:25:14,523 | WARNING | ELSA.JK empty data on attempt 4
+2026-12-17 16:25:15,257 | INFO | ELSA.JK - no data
+2026-12-17 16:25:16,060 | WARNING | EMTK.JK empty data on attempt 1
+2026-12-17 16:25:17,677 | WARNING | EMTK.JK empty data on attempt 2
+2026-12-17 16:25:19,332 | WARNING | EMTK.JK empty data on attempt 3
+2026-12-17 16:25:20,668 | WARNING | EMTK.JK empty data on attempt 4
+2026-12-17 16:25:21,732 | INFO | EMTK.JK - no data
+2026-12-17 16:25:23,299 | WARNING | ENRG.JK empty data on attempt 1
+2026-12-17 16:25:24,500 | WARNING | ENRG.JK empty data on attempt 2
+2026-12-17 16:25:25,976 | WARNING | ENRG.JK empty data on attempt 3
+2026-12-17 16:25:27,084 | WARNING | ENRG.JK empty data on attempt 4
+2026-12-17 16:25:28,511 | INFO | ENRG.JK - no data
+2026-12-17 16:25:29,125 | WARNING | ERAA.JK empty data on attempt 1
+2026-12-17 16:25:30,884 | WARNING | ERAA.JK empty data on attempt 2
+2026-12-17 16:25:33,436 | WARNING | ERAA.JK empty data on attempt 3
+2026-12-17 16:25:35,343 | WARNING | ERAA.JK empty data on attempt 4
+2026-12-17 16:25:36,444 | INFO | ERAA.JK - no data
+2026-12-17 16:25:37,103 | WARNING | ESSA.JK empty data on attempt 1
+2026-12-17 16:25:38,623 | WARNING | ESSA.JK empty data on attempt 2
+2026-12-17 16:25:40,947 | WARNING | ESSA.JK empty data on attempt 3
+2026-12-17 16:25:43,787 | WARNING | ESSA.JK empty data on attempt 4
+2026-12-17 16:25:44,357 | INFO | ESSA.JK - no data
+2026-12-17 16:25:45,179 | WARNING | EXCL.JK empty data on attempt 1
+2026-12-17 16:25:46,367 | WARNING | EXCL.JK empty data on attempt 2
+2026-12-17 16:25:47,662 | WARNING | EXCL.JK empty data on attempt 3
+2026-12-17 16:25:49,578 | WARNING | EXCL.JK empty data on attempt 4
+2026-12-17 16:25:50,105 | INFO | EXCL.JK - no data
+2026-12-17 16:25:50,838 | WARNING | GGRM.JK empty data on attempt 1
+2026-12-17 16:25:52,598 | WARNING | GGRM.JK empty data on attempt 2
+2026-12-17 16:25:54,386 | WARNING | GGRM.JK empty data on attempt 3
+2026-12-17 16:25:56,456 | WARNING | GGRM.JK empty data on attempt 4
+2026-12-17 16:25:57,221 | INFO | GGRM.JK - no data
+2026-12-17 16:25:57,840 | WARNING | GOTO.JK empty data on attempt 1
+2026-12-17 16:25:59,756 | WARNING | GOTO.JK empty data on attempt 2
+2026-12-17 16:26:01,277 | WARNING | GOTO.JK empty data on attempt 3
+2026-12-17 16:26:02,784 | WARNING | GOTO.JK empty data on attempt 4
+2026-12-17 16:26:04,009 | INFO | GOTO.JK - no data
+2026-12-17 16:26:04,741 | WARNING | HEAL.JK empty data on attempt 1
+2026-12-17 16:26:06,598 | WARNING | HEAL.JK empty data on attempt 2
+2026-12-17 16:26:07,924 | WARNING | HEAL.JK empty data on attempt 3
+2026-12-17 16:26:09,288 | WARNING | HEAL.JK empty data on attempt 4
+2026-12-17 16:26:09,883 | INFO | HEAL.JK - no data
+2026-12-17 16:26:10,473 | WARNING | HRTA.JK empty data on attempt 1
+2026-12-17 16:26:12,520 | WARNING | HRTA.JK empty data on attempt 2
+2026-12-17 16:26:14,803 | WARNING | HRTA.JK empty data on attempt 3
+2026-12-17 16:26:17,188 | WARNING | HRTA.JK empty data on attempt 4
+2026-12-17 16:26:18,283 | INFO | HRTA.JK - no data
+2026-12-17 16:26:18,773 | WARNING | HRUM.JK empty data on attempt 1
+2026-12-17 16:26:20,345 | WARNING | HRUM.JK empty data on attempt 2
+2026-12-17 16:26:22,585 | WARNING | HRUM.JK empty data on attempt 3
+2026-12-17 16:26:25,316 | WARNING | HRUM.JK empty data on attempt 4
+2026-12-17 16:26:26,241 | INFO | HRUM.JK - no data
+2026-12-17 16:26:26,843 | WARNING | ICBP.JK empty data on attempt 1
+2026-12-17 16:26:28,754 | WARNING | ICBP.JK empty data on attempt 2
+2026-12-17 16:26:30,507 | WARNING | ICBP.JK empty data on attempt 3
+2026-12-17 16:26:33,324 | WARNING | ICBP.JK empty data on attempt 4
+2026-12-17 16:26:34,723 | INFO | ICBP.JK - no data
+2026-12-17 16:26:36,388 | WARNING | INCO.JK empty data on attempt 1
+2026-12-17 16:26:39,016 | WARNING | INCO.JK empty data on attempt 2
+2026-12-17 16:26:41,823 | WARNING | INCO.JK empty data on attempt 3
+2026-12-17 16:26:44,121 | WARNING | INCO.JK empty data on attempt 4
+2026-12-17 16:26:44,642 | INFO | INCO.JK - no data
+2026-12-17 16:26:45,216 | WARNING | INDF.JK empty data on attempt 1
+2026-12-17 16:26:47,405 | WARNING | INDF.JK empty data on attempt 2
+2026-12-17 16:26:48,838 | WARNING | INDF.JK empty data on attempt 3
+2026-12-17 16:26:51,678 | WARNING | INDF.JK empty data on attempt 4
+2026-12-17 16:26:53,172 | INFO | INDF.JK - no data
+2026-12-17 16:26:55,284 | WARNING | INDY.JK empty data on attempt 1
+2026-12-17 16:26:57,142 | WARNING | INDY.JK empty data on attempt 2
+2026-12-17 16:26:59,141 | WARNING | INDY.JK empty data on attempt 3
+2026-12-17 16:27:00,635 | WARNING | INDY.JK empty data on attempt 4
+2026-12-17 16:27:01,158 | INFO | INDY.JK - no data
+2026-12-17 16:27:03,248 | WARNING | INKP.JK empty data on attempt 1
+2026-12-17 16:27:05,499 | WARNING | INKP.JK empty data on attempt 2
+2026-12-17 16:27:08,242 | WARNING | INKP.JK empty data on attempt 3
+2026-12-17 16:27:10,875 | WARNING | INKP.JK empty data on attempt 4
+2026-12-17 16:27:12,302 | INFO | INKP.JK - no data
+2026-12-17 16:27:12,875 | WARNING | INTP.JK empty data on attempt 1
+2026-12-17 16:27:14,378 | WARNING | INTP.JK empty data on attempt 2
+2026-12-17 16:27:16,662 | WARNING | INTP.JK empty data on attempt 3
+2026-12-17 16:27:19,032 | WARNING | INTP.JK empty data on attempt 4
+2026-12-17 16:27:20,239 | INFO | INTP.JK - no data
+2026-12-17 16:27:21,946 | WARNING | ISAT.JK empty data on attempt 1
+2026-12-17 16:27:23,084 | WARNING | ISAT.JK empty data on attempt 2
+2026-12-17 16:27:24,195 | WARNING | ISAT.JK empty data on attempt 3
+2026-12-17 16:27:27,152 | WARNING | ISAT.JK empty data on attempt 4
+2026-12-17 16:27:27,966 | INFO | ISAT.JK - no data
+2026-12-17 16:27:29,501 | WARNING | ITMG.JK empty data on attempt 1
+2026-12-17 16:27:31,179 | WARNING | ITMG.JK empty data on attempt 2
+2026-12-17 16:27:33,439 | WARNING | ITMG.JK empty data on attempt 3
+2026-12-17 16:27:34,701 | WARNING | ITMG.JK empty data on attempt 4
+2026-12-17 16:27:35,325 | INFO | ITMG.JK - no data
+2026-12-17 16:27:35,989 | WARNING | JPFA.JK empty data on attempt 1
+2026-12-17 16:27:37,799 | WARNING | JPFA.JK empty data on attempt 2
+2026-12-17 16:27:39,130 | WARNING | JPFA.JK empty data on attempt 3
+2026-12-17 16:27:42,204 | WARNING | JPFA.JK empty data on attempt 4
+2026-12-17 16:27:42,711 | INFO | JPFA.JK - no data
+2026-12-17 16:27:43,400 | WARNING | JSMR.JK empty data on attempt 1
+2026-12-17 16:27:45,567 | WARNING | JSMR.JK empty data on attempt 2
+2026-12-17 16:27:47,932 | WARNING | JSMR.JK empty data on attempt 3
+2026-12-17 16:27:49,983 | WARNING | JSMR.JK empty data on attempt 4
+2026-12-17 16:27:51,417 | INFO | JSMR.JK - no data
+2026-12-17 16:27:53,050 | WARNING | KIJA.JK empty data on attempt 1
+2026-12-17 16:27:54,508 | WARNING | KIJA.JK empty data on attempt 2
+2026-12-17 16:27:56,740 | WARNING | KIJA.JK empty data on attempt 3
+2026-12-17 16:27:58,101 | WARNING | KIJA.JK empty data on attempt 4
+2026-12-17 16:27:58,859 | INFO | KIJA.JK - no data
+2026-12-17 16:27:59,445 | WARNING | KLBF.JK empty data on attempt 1
+2026-12-17 16:28:01,891 | WARNING | KLBF.JK empty data on attempt 2
+2026-12-17 16:28:03,814 | WARNING | KLBF.JK empty data on attempt 3
+2026-12-17 16:28:05,964 | WARNING | KLBF.JK empty data on attempt 4
+2026-12-17 16:28:06,772 | INFO | KLBF.JK - no data
+2026-12-17 16:28:07,392 | WARNING | KPIG.JK empty data on attempt 1
+2026-12-17 16:28:10,289 | WARNING | KPIG.JK empty data on attempt 2
+2026-12-17 16:28:11,704 | WARNING | KPIG.JK empty data on attempt 3
+2026-12-17 16:28:13,329 | WARNING | KPIG.JK empty data on attempt 4
+2026-12-17 16:28:14,063 | INFO | KPIG.JK - no data
+2026-12-17 16:28:14,721 | WARNING | MAPA.JK empty data on attempt 1
+2026-12-17 16:28:16,798 | WARNING | MAPA.JK empty data on attempt 2
+2026-12-17 16:28:18,650 | WARNING | MAPA.JK empty data on attempt 3
+2026-12-17 16:28:21,152 | WARNING | MAPA.JK empty data on attempt 4
+2026-12-17 16:28:21,794 | INFO | MAPA.JK - no data
+2026-12-17 16:28:22,430 | WARNING | MAPI.JK empty data on attempt 1
+2026-12-17 16:28:23,782 | WARNING | MAPI.JK empty data on attempt 2
+2026-12-17 16:28:25,593 | WARNING | MAPI.JK empty data on attempt 3
+2026-12-17 16:28:27,005 | WARNING | MAPI.JK empty data on attempt 4
+2026-12-17 16:28:28,362 | INFO | MAPI.JK - no data
+2026-12-17 16:28:29,079 | WARNING | MBMA.JK empty data on attempt 1
+2026-12-17 16:28:30,262 | WARNING | MBMA.JK empty data on attempt 2
+2026-12-17 16:28:31,693 | WARNING | MBMA.JK empty data on attempt 3
+2026-12-17 16:28:32,856 | WARNING | MBMA.JK empty data on attempt 4
+2026-12-17 16:28:34,135 | INFO | MBMA.JK - no data
+2026-12-17 16:28:34,736 | WARNING | MDKA.JK empty data on attempt 1
+2026-12-17 16:28:37,862 | WARNING | MDKA.JK empty data on attempt 2
+2026-12-17 16:28:39,679 | WARNING | MDKA.JK empty data on attempt 3
+2026-12-17 16:28:41,227 | WARNING | MDKA.JK empty data on attempt 4
+2026-12-17 16:28:41,908 | INFO | MDKA.JK - no data
+2026-12-17 16:28:43,627 | WARNING | MEDC.JK empty data on attempt 1
+2026-12-17 16:28:47,777 | WARNING | MEDC.JK empty data on attempt 2
+2026-12-17 16:28:49,931 | WARNING | MEDC.JK empty data on attempt 3
+2026-12-17 16:28:51,562 | WARNING | MEDC.JK empty data on attempt 4
+2026-12-17 16:28:52,694 | INFO | MEDC.JK - no data
+2026-12-17 16:28:53,266 | WARNING | MIKA.JK empty data on attempt 1
+2026-12-17 16:28:55,924 | WARNING | MIKA.JK empty data on attempt 2
+2026-12-17 16:28:57,862 | WARNING | MIKA.JK empty data on attempt 3
+2026-12-17 16:28:59,225 | WARNING | MIKA.JK empty data on attempt 4
+2026-12-17 16:29:00,267 | INFO | MIKA.JK - no data
+2026-12-17 16:29:01,879 | WARNING | MYOR.JK empty data on attempt 1
+2026-12-17 16:29:03,197 | WARNING | MYOR.JK empty data on attempt 2
+2026-12-17 16:29:05,700 | WARNING | MYOR.JK empty data on attempt 3
+2026-12-17 16:29:07,702 | WARNING | MYOR.JK empty data on attempt 4
+2026-12-17 16:29:08,927 | INFO | MYOR.JK - no data
+2026-12-17 16:29:09,480 | WARNING | PANI.JK empty data on attempt 1
+2026-12-17 16:29:10,749 | WARNING | PANI.JK empty data on attempt 2
+2026-12-17 16:29:11,993 | WARNING | PANI.JK empty data on attempt 3
+2026-12-17 16:29:14,010 | WARNING | PANI.JK empty data on attempt 4
+2026-12-17 16:29:14,672 | INFO | PANI.JK - no data
+2026-12-17 16:29:16,394 | WARNING | PGAS.JK empty data on attempt 1
+2026-12-17 16:29:17,914 | WARNING | PGAS.JK empty data on attempt 2
+2026-12-17 16:29:19,623 | WARNING | PGAS.JK empty data on attempt 3
+2026-12-17 16:29:21,860 | WARNING | PGAS.JK empty data on attempt 4
+2026-12-17 16:29:23,271 | INFO | PGAS.JK - no data
+2026-12-17 16:29:24,991 | WARNING | PGEO.JK empty data on attempt 1
+2026-12-17 16:29:26,858 | WARNING | PGEO.JK empty data on attempt 2
+2026-12-17 16:29:28,727 | WARNING | PGEO.JK empty data on attempt 3
+2026-12-17 16:29:30,250 | WARNING | PGEO.JK empty data on attempt 4
+2026-12-17 16:29:31,103 | INFO | PGEO.JK - no data
+2026-12-17 16:29:31,738 | WARNING | PNLF.JK empty data on attempt 1
+2026-12-17 16:29:33,331 | WARNING | PNLF.JK empty data on attempt 2
+2026-12-17 16:29:35,416 | WARNING | PNLF.JK empty data on attempt 3
+2026-12-17 16:29:38,019 | WARNING | PNLF.JK empty data on attempt 4
+2026-12-17 16:29:38,529 | INFO | PNLF.JK - no data
+2026-12-17 16:29:39,131 | WARNING | PTBA.JK empty data on attempt 1
+2026-12-17 16:29:41,600 | WARNING | PTBA.JK empty data on attempt 2
+2026-12-17 16:29:43,566 | WARNING | PTBA.JK empty data on attempt 3
+2026-12-17 16:29:46,469 | WARNING | PTBA.JK empty data on attempt 4
+2026-12-17 16:29:47,288 | INFO | PTBA.JK - no data
+2026-12-17 16:29:47,858 | WARNING | PTRO.JK empty data on attempt 1
+2026-12-17 16:29:49,759 | WARNING | PTRO.JK empty data on attempt 2
+2026-12-17 16:29:52,581 | WARNING | PTRO.JK empty data on attempt 3
+2026-12-17 16:29:54,552 | WARNING | PTRO.JK empty data on attempt 4
+2026-12-17 16:29:55,609 | INFO | PTRO.JK - no data
+2026-12-17 16:29:56,221 | WARNING | PWON.JK empty data on attempt 1
+2026-12-17 16:29:57,698 | WARNING | PWON.JK empty data on attempt 2
+2026-12-17 16:29:59,287 | WARNING | PWON.JK empty data on attempt 3
+2026-12-17 16:30:00,782 | WARNING | PWON.JK empty data on attempt 4
+2026-12-17 16:30:01,634 | INFO | PWON.JK - no data
+2026-12-17 16:30:02,303 | WARNING | RAJA.JK empty data on attempt 1
+2026-12-17 16:30:04,038 | WARNING | RAJA.JK empty data on attempt 2
+2026-12-17 16:30:05,841 | WARNING | RAJA.JK empty data on attempt 3
+2026-12-17 16:30:06,940 | WARNING | RAJA.JK empty data on attempt 4
+2026-12-17 16:30:07,745 | INFO | RAJA.JK - no data
+2026-12-17 16:30:08,325 | WARNING | RATU.JK empty data on attempt 1
+2026-12-17 16:30:09,676 | WARNING | RATU.JK empty data on attempt 2
+2026-12-17 16:30:11,386 | WARNING | RATU.JK empty data on attempt 3
+2026-12-17 16:30:13,169 | WARNING | RATU.JK empty data on attempt 4
+2026-12-17 16:30:14,021 | INFO | RATU.JK - no data
+2026-12-17 16:30:14,656 | WARNING | SCMA.JK empty data on attempt 1
+2026-12-17 16:30:16,081 | WARNING | SCMA.JK empty data on attempt 2
+2026-12-17 16:30:17,164 | WARNING | SCMA.JK empty data on attempt 3
+2026-12-17 16:30:20,763 | WARNING | SCMA.JK empty data on attempt 4
+2026-12-17 16:30:21,791 | INFO | SCMA.JK - no data
+2026-12-17 16:30:22,408 | WARNING | SIDO.JK empty data on attempt 1
+2026-12-17 16:30:23,923 | WARNING | SIDO.JK empty data on attempt 2
+2026-12-17 16:30:25,033 | WARNING | SIDO.JK empty data on attempt 3
+2026-12-17 16:30:26,801 | WARNING | SIDO.JK empty data on attempt 4
+2026-12-17 16:30:28,057 | INFO | SIDO.JK - no data
+2026-12-17 16:30:28,963 | WARNING | SMGR.JK empty data on attempt 1
+2026-12-17 16:30:31,106 | WARNING | SMGR.JK empty data on attempt 2
+2026-12-17 16:30:32,723 | WARNING | SMGR.JK empty data on attempt 3
+2026-12-17 16:30:34,296 | WARNING | SMGR.JK empty data on attempt 4
+2026-12-17 16:30:34,966 | INFO | SMGR.JK - no data
+2026-12-17 16:30:35,598 | WARNING | SMRA.JK empty data on attempt 1
+2026-12-17 16:30:37,048 | WARNING | SMRA.JK empty data on attempt 2
+2026-12-17 16:30:38,663 | WARNING | SMRA.JK empty data on attempt 3
+2026-12-17 16:30:40,258 | WARNING | SMRA.JK empty data on attempt 4
+2026-12-17 16:30:41,572 | INFO | SMRA.JK - no data
+2026-12-17 16:30:42,376 | WARNING | SSIA.JK empty data on attempt 1
+2026-12-17 16:30:46,438 | WARNING | SSIA.JK empty data on attempt 2
+2026-12-17 16:30:48,359 | WARNING | SSIA.JK empty data on attempt 3
+2026-12-17 16:30:50,476 | WARNING | SSIA.JK empty data on attempt 4
+2026-12-17 16:30:51,916 | INFO | SSIA.JK - no data
+2026-12-17 16:30:52,546 | WARNING | TAPG.JK empty data on attempt 1
+2026-12-17 16:30:54,639 | WARNING | TAPG.JK empty data on attempt 2
+2026-12-17 16:30:56,629 | WARNING | TAPG.JK empty data on attempt 3
+2026-12-17 16:30:58,888 | WARNING | TAPG.JK empty data on attempt 4
+2026-12-17 16:30:59,474 | INFO | TAPG.JK - no data
+2026-12-17 16:31:00,225 | WARNING | TLKM.JK empty data on attempt 1
+2026-12-17 16:31:01,683 | WARNING | TLKM.JK empty data on attempt 2
+2026-12-17 16:31:03,279 | WARNING | TLKM.JK empty data on attempt 3
+2026-12-17 16:31:05,995 | WARNING | TLKM.JK empty data on attempt 4
+2026-12-17 16:31:07,385 | INFO | TLKM.JK - no data
+2026-12-17 16:31:08,476 | WARNING | TOWR.JK empty data on attempt 1
+2026-12-17 16:31:09,732 | WARNING | TOWR.JK empty data on attempt 2
+2026-12-17 16:31:11,474 | WARNING | TOWR.JK empty data on attempt 3
+2026-12-17 16:31:14,016 | WARNING | TOWR.JK empty data on attempt 4
+2026-12-17 16:31:14,814 | INFO | TOWR.JK - no data
+2026-12-17 16:31:16,773 | WARNING | TPIA.JK empty data on attempt 1
+2026-12-17 16:31:18,147 | WARNING | TPIA.JK empty data on attempt 2
+2026-12-17 16:31:19,725 | WARNING | TPIA.JK empty data on attempt 3
+2026-12-17 16:31:21,452 | WARNING | TPIA.JK empty data on attempt 4
+2026-12-17 16:31:22,155 | INFO | TPIA.JK - no data
+2026-12-17 16:31:22,786 | WARNING | UNTR.JK empty data on attempt 1
+2026-12-17 16:31:24,408 | WARNING | UNTR.JK empty data on attempt 2
+2026-12-17 16:31:27,466 | WARNING | UNTR.JK empty data on attempt 3
+2026-12-17 16:31:29,283 | WARNING | UNTR.JK empty data on attempt 4
+2026-12-17 16:31:30,641 | INFO | UNTR.JK - no data
+2026-12-17 16:31:31,226 | WARNING | UNVR.JK empty data on attempt 1
+2026-12-17 16:31:33,216 | WARNING | UNVR.JK empty data on attempt 2
+2026-12-17 16:31:35,251 | WARNING | UNVR.JK empty data on attempt 3
+2026-12-17 16:31:37,348 | WARNING | UNVR.JK empty data on attempt 4
+2026-12-17 16:31:38,457 | INFO | UNVR.JK - no data
+2026-12-17 16:31:39,066 | WARNING | WIFI.JK empty data on attempt 1
+2026-12-17 16:31:40,283 | WARNING | WIFI.JK empty data on attempt 2
+2026-12-17 16:31:42,226 | WARNING | WIFI.JK empty data on attempt 3
+2026-12-17 16:31:44,519 | WARNING | WIFI.JK empty data on attempt 4
+2026-12-17 16:31:45,110 | INFO | WIFI.JK - no data
+2026-12-17 16:31:45,110 | INFO | SCAN DONE | scanned=0 failed=80 setups=0 output=alert.csv
